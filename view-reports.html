@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and track all reported civic issues - CivicConnect">
+  <title>View Reports - CivicConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/view-reports.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Civic<span>Connect</span>.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="report.html">Report Issue</a></li>
+        <li><a href="view-reports.html">View Reports</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>All Reports</h1>
+
+    <!-- Filter dropdowns -->
+    <div class="filters">
+      <div class="filter-group">
+        <label for="filterCategory">Filter by Category:</label>
+        <select id="filterCategory">
+          <option value="All">All Categories</option>
+          <option value="Pothole">Pothole</option>
+          <option value="Garbage">Garbage</option>
+          <option value="Streetlight">Streetlight</option>
+          <option value="Water Leakage">Water Leakage</option>
+          <option value="Drainage">Drainage</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filterStatus">Filter by Status:</label>
+        <select id="filterStatus">
+          <option value="All">All Statuses</option>
+          <option value="Reported">Reported</option>
+          <option value="In Progress">In Progress</option>
+          <option value="Resolved">Resolved</option>
+        </select>
+      </div>
+    </div>
+
+    <p id="reportCount" style="margin-bottom: 15px; color: #666;"></p>
+
+    <!-- Reports will be rendered here by JS -->
+    <div id="reportsContainer">
+      <p class="loading-text">Loading reports...</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p><span class="footer-brand">Civic<span>Connect</span>.</span> — Empowering communities to build better neighborhoods.</p>
+      <p>Contact: <a href="mailto:civicconnect.help@gmail.com">civicconnect.help@gmail.com</a> | Phone: +91 98765 43210</p>
+      <p class="footer-copyright">&copy; 2026 CivicConnect. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Firebase SDK loaded from CDN -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/view-reports.js"></script>
+
+</body>
+</html>
